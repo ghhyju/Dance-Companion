@@ -1,0 +1,14 @@
+.downloads/
+build/
+build-native/
+build-0.1.1/
+build-0.2.0/
+build-0.2.1/
+build-0.2.2/
+build-0.2.3/
+build-0.2.4/
+build-0.2.5/
+build-0.2.6/
+third_party/
+dist/
+__pycache__/
